@@ -20,7 +20,7 @@ Step 5: Run the Python AI Scripts
 python simple_log_analysis.py 
 python aiops_log_analysis.py
 
-Note: download/copy/paste these three files and put into the below UI and see the result (these files will generate once we run above two script line no-20 & 21)
+Note: download/copy/paste these three files from from the vm and save into your local hen put into the below UI and see the result (these files will generate once we run above two script line no-20 & 21)
 log_level_frequency.png
 system_logs.txt
 anomalies_report_20261220_131023.csv
