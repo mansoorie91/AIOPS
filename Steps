@@ -1,0 +1,27 @@
+Step 1: Download the Code 
+git clone https://github.com/mansoorie91/AIOPS.git
+cd AIOPS
+
+Step 2: Download Python
+apt update ; apt install python3 python3-pip python3-venv -y
+
+
+Step 3: Create & Activate the virtual environment 
+python3 -m venv venv
+source venv/bin/activate
+
+Step 4: Install dependencies
+
+pip install pandas numpy scikit-learn tabulate
+pip install pandas numpy scikit-learn tabulate matplotlib Colorama
+
+Step 5: Run the Python AI Scripts
+
+python simple_log_analysis.py 
+python aiops_log_analysis.py
+
+Note: download/copy/paste these three files and put into the below UI and see the result (these files will generate once we run above two script line no-20 & 21)
+log_level_frequency.png
+system_logs.txt
+anomalies_report_20261220_131023.csv
+https://www.clouddevopshub.com/s/pages/aiops
